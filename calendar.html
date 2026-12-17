@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Namdhari calendar 2026–27 | Namdhari Sikh Sangat UK</title>
+<meta name="description" content="Namdhari Sikh calendar for 2026 and 2027: Gurpurabs, melas, Sangrand, Puranmashi and Masya dates, plus UK Sangat events.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Noto+Serif+Gurmukhi:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html#top" aria-label="Namdhari Sikh Sangat UK, home">
+      <img src="assets/logo.png" alt="">
+      <span>NAMDHARI<br>SIKHS UK</span>
+    </a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="index.html#about">About</a>
+      <a href="namdhari-sikhs.html">Namdhari Sikhs</a>
+      <a href="index.html#history">Our history</a>
+      <a href="index.html#seva">Seva</a>
+      <a href="index.html#gurdwaras">Gurdwaras</a>
+      <a href="calendar.html" aria-current="page">Calendar</a>
+      <a href="safeguarding.html">Safeguarding</a>
+      <a href="index.html#contact">Contact</a>
+      <a class="btn btn-primary" href="index.html#gurdwaras">Visit a Gurdwara</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="cal-hero" id="top">
+  <div class="wrap">
+    <h1>Namdhari calendar 2026–27</h1>
+    <p>Gurpurabs, melas and important dates for the year, with UK Sangat events. Dates follow the Punjabi Jantri and the Namdhari Sant Khalsa Calendar, and may change.</p>
+  </div>
+</section>
+
+<section class="cal-body">
+  <div class="wrap">
+    <div class="next" id="next" hidden>
+      <div>
+        <span class="next-label">Next</span>
+        <strong id="next-title"></strong>
+        <span id="next-date"></span>
+      </div>
+      <a class="btn btn-primary" id="next-cal" target="_blank" rel="noopener">Add to Google Calendar</a>
+    </div>
+
+    <div class="controls">
+      <div class="filters" role="group" aria-label="Show dates by type">
+        <button type="button" data-f="all" aria-pressed="true">All dates</button>
+        <button type="button" data-f="uk" aria-pressed="false"><i class="dot uk"></i>UK Sangat events</button>
+        <button type="button" data-f="gurpurab" aria-pressed="false"><i class="dot gurpurab"></i>Gurpurabs</button>
+        <button type="button" data-f="mela" aria-pressed="false"><i class="dot mela"></i>Melas and Shaheedi</button>
+        <button type="button" data-f="sangrand" aria-pressed="false"><i class="dot sangrand"></i>Sangrand</button>
+        <button type="button" data-f="moon" aria-pressed="false"><i class="dot moon"></i>Puranmashi and Masya</button>
+        <button type="button" data-f="other" aria-pressed="false"><i class="dot other"></i>Other dates</button>
+      </div>
+      <label class="past"><input type="checkbox" id="show-past"> Show past dates</label>
+    </div>
+
+    <div id="months" aria-live="polite"></div>
+    <p class="empty" id="empty" hidden>No upcoming dates of this type. Tick "Show past dates" to see earlier ones.</p>
+
+    <p class="source">Please check with your local Gurdwara before travelling.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <img src="assets/logo-white.png" alt="Namdhari Sikhs UK">
+        <p>Truthful living, caring for all.</p>
+        <p class="charity">Registered charity no. 1168884</p>
+      </div>
+      <div>
+        <h4>Visit</h4>
+        <ul>
+          <li><a href="index.html#gurdwaras">East London</a></li>
+          <li><a href="index.html#gurdwaras">Birmingham</a></li>
+          <li><a href="index.html#gurdwaras">Southall</a></li>
+          <li><a href="index.html#gurdwaras">Leicester</a></li>
+          <li><a href="index.html#gurdwaras">Leeds</a></li>
+          <li><a href="calendar.html">Calendar</a></li>
+          <li><a href="namdhari-sikhs.html">Namdhari Sikhs</a></li>
+          <li><a href="safeguarding.html">Safeguarding</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+447967107397">07967 107397</a></li>
+          <li><a href="mailto:hello@namdharisikhs.co.uk">hello@namdharisikhs.co.uk</a></li>
+        </ul>
+        <a class="foot-nl" href="http://eepurl.com/dAHZFn" target="_blank" rel="noopener">Sign up to our newsletter</a>
+        <div class="social">
+          <a href="https://www.instagram.com/namdharisikhsuk/" target="_blank" rel="noopener" aria-label="Instagram: namdharisikhsuk">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            namdharisikhsuk
+          </a>
+          <a href="https://www.instagram.com/namdhariukarchive/" target="_blank" rel="noopener" aria-label="Instagram: namdhariukarchive">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            namdhariukarchive
+          </a>
+          <a href="https://www.facebook.com/groups/NamdhariSikhSangatUKandIreland" target="_blank" rel="noopener" aria-label="Facebook group: Namdhari Sikh Sangat UK and Ireland">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg>
+            Facebook group
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="copy">
+      <span>&copy; <span id="year">2026</span> Namdhari Sikh Sangat UK. Registered charity in England and Wales, no. 1168884</span>
+      <a href="#top">Back to top</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+const EVENTS = [{"d": "2026-01-01", "t": "New Year’s Day 2026", "c": "other"}, {"d": "2026-01-03", "t": "Puranmashi: Full Moon Night", "c": "moon"}, {"d": "2026-01-13", "t": "Lohri", "c": "other"}, {"d": "2026-01-14", "t": "Sangrand: Magh", "c": "sangrand"}, {"d": "2026-01-14", "t": "Mela Maghi Muktsar", "c": "mela"}, {"d": "2026-01-17", "t": "Shaheedi Mela Malerkotla Day 1", "c": "mela"}, {"d": "2026-01-18", "t": "Pardesh Gavan – Sri Satguru Ram Singh Ji", "c": "gurpurab"}, {"d": "2026-01-18", "t": "Shaheedi Mela Malerkotla Day 2", "c": "mela"}, {"d": "2026-01-18", "t": "Masya: New Moon Night", "c": "moon"}, {"d": "2026-01-23", "t": "Avtar Gurpurab Sri Satguru Ram Singh Ji / Basant Panchmi", "c": "gurpurab"}, {"d": "2026-01-26", "t": "Republic Day India", "c": "other"}, {"d": "2026-01-31", "t": "Parkash Gurpurab Sri Guru Har Rai Ji", "c": "gurpurab"}, {"d": "2026-02-01", "t": "Puranmashi: Full Moon Night", "c": "moon"}, {"d": "2026-02-01", "t": "Bhagat Ravidass Jayanti", "c": "other"}, {"d": "2026-02-12", "t": "Sangrand: Phagun", "c": "sangrand"}, {"d": "2026-02-15", "t": "Maha Shivratri", "c": "other"}, {"d": "2026-02-17", "t": "Masya: New Moon Night", "c": "moon"}, {"d": "2026-03-03", "t": "Hola Mahala, Sri Bhaini Sahib (3–8 March)", "c": "mela"}, {"d": "2026-03-03", "t": "Holi", "c": "other"}, {"d": "2026-03-03", "t": "Parkash Gurpurab Sri Satguru Balak Singh Ji", "c": "gurpurab"}, {"d": "2026-03-03", "t": "Puranmashi: Full Moon Night", "c": "moon"}, {"d": "2026-03-06", "t": "Parkash Gurpurab Sri Satguru Partap Singh Ji", "c": "gurpurab"}, {"d": "2026-03-14", "t": "Sangrand: Chet", "c": "sangrand"}, {"d": "2026-03-17", "t": "Gurgaddi Diwas Sri Guru Har Rai Ji", "c": "gurpurab"}, {"d": "2026-03-19", "t": "Masya: New Moon Night", "c": "moon"}, {"d": "2026-03-19", "t": "Gurgaddi Diwas Sri Guru Amar Das Ji", "c": "gurpurab"}, {"d": "2026-03-22", "t": "Jyoti Jyot Diwas Sri Guru Angad Dev Ji", "c": "gurpurab"}, {"d": "2026-03-23", "t": "Martyrs’ Day – Shaheed Bhagat Singh Ji", "c": "mela"}, {"d": "2026-03-23", "t": "Jyoti Jyot Diwas Sri Guru Hargobind Ji", "c": "gurpurab"}, {"d": "2026-03-26", "t": "Ram Navmi", "c": "other"}, {"d": "2026-03-29", "t": "UK Summer Time starts", "c": "other"}, {"d": "2026-04-01", "t": "Gurgaddi Diwas Sri Guru Teg Bahadur Ji", "c": "gurpurab"}, {"d": "2026-04-01", "t": "Jyoti Jyot Diwas Sri Guru Harkrishan Ji", "c": "gurpurab"}, {"d": "2026-04-02", "t": "Puranmashi: Full Moon Night", "c": "moon"}, {"d": "2026-04-03", "t": "Good Friday", "c": "other"}, {"d": "2026-04-04", "t": "Jyoti Jyot Diwas Mata Chand Kaur Ji", "c": "gurpurab"}, {"d": "2026-04-05", "t": "Easter Sunday", "c": "other"}, {"d": "2026-04-07", "t": "Parkash Gurpurab Sri Guru Teg Bahadur Ji", "c": "gurpurab"}, {"d": "2026-04-09", "t": "Parkash Gurpurab Sri Guru Arjan Dev Ji", "c": "gurpurab"}, {"d": "2026-04-13", "t": "Satguru Ram Singh Ji establishes the Sant Khalsa", "c": "gurpurab"}, {"d": "2026-04-13", "t": "Saka of Jallianwala Bagh Massacre", "c": "mela"}, {"d": "2026-04-14", "t": "Vaisakhi / Khalsa Sajna Diwas", "c": "mela"}, {"d": "2026-04-14", "t": "Sangrand: Vaisakh", "c": "sangrand"}, {"d": "2026-04-17", "t": "Masya: New Moon Night", "c": "moon"}, {"d": "2026-04-18", "t": "Parkash Gurpurab Sri Guru Angad Dev Ji", "c": "gurpurab"}, {"d": "2026-04-21", "t": "Janam Bhagat Dhanna Ji", "c": "other"}, {"d": "2026-04-26", "t": "Gurgaddi Diwas Sri Satguru Balak Singh Ji", "c": "gurpurab"}, {"d": "2026-04-30", "t": "Parkash Gurpurab Sri Guru Amar Das Ji", "c": "gurpurab"}, {"d": "2026-05-01", "t": "Puranmashi: Full Moon Night", "c": "moon"}, {"d": "2026-05-12", "t": "Sirhind Conquest Day", "c": "mela"}, {"d": "2026-05-12", "t": "Jyoti Jyot Diwas Sri Satguru Hari Singh Ji", "c": "gurpurab"}, {"d": "2026-05-15", "t": "Sangrand: Jeth", "c": "sangrand"}, {"d": "2026-05-16", "t": "Masya: New Moon Night", "c": "moon"}, {"d": "2026-05-19", "t": "Jyoti Jyot Diwas Sri Guru Gobind Singh Ji", "c": "gurpurab"}, {"d": "2026-05-25", "t": "Gurgaddi Diwas Sri Satguru Partap Singh Ji", "c": "gurpurab"}, {"d": "2026-05-31", "t": "Puranmashi: Full Moon Night", "c": "moon"}, {"d": "2026-06-01", "t": "Satguru Ram Singh Ji initiates the first Amrit for women", "c": "gurpurab"}, {"d": "2026-06-03", "t": "Satguru Ram Singh Ji initiates the first Anand Karaj ceremony", "c": "gurpurab"}, {"d": "2026-06-08", "t": "Gurgaddi Diwas Sri Guru Hargobind Ji", "c": "gurpurab"}, {"d": "2026-06-10", "t": "Barsi of Suba Sahib Singh Ji (1879)", "c": "mela"}, {"d": "2026-06-15", "t": "Sangrand: Harh", "c": "sangrand"}, {"d": "2026-06-15", "t": "Masya: New Moon Night", "c": "moon"}, {"d": "2026-06-18", "t": "Shaheedi Gurpurab Sri Guru Arjan Dev Ji", "c": "gurpurab"}, {"d": "2026-06-25", "t": "Nimani Ekadashi", "c": "other"}, {"d": "2026-06-25", "t": "Shaheedi Diwas Baba Banda Singh Bahadur", "c": "mela"}, {"d": "2026-06-28", "t": "Barsi Maharaja Ranjit Singh Ji", "c": "mela"}, {"d": "2026-06-29", "t": "Puranmashi: Full Moon Night", "c": "moon"}, {"d": "2026-06-29", "t": "Bhagat Kabir Ji Jayanti", "c": "other"}, {"d": "2026-06-30", "t": "Parkash Gurpurab Sri Guru Hargobind Ji", "c": "gurpurab"}, {"d": "2026-07-09", "t": "Shaheedi Diwas Bhai Mani Singh Ji", "c": "mela"}, {"d": "2026-07-12", "t": "Sangrand: Sawan", "c": "sangrand"}, {"d": "2026-07-14", "t": "Masya: New Moon Night", "c": "moon"}, {"d": "2026-07-16", "t": "Shaheedi Diwas Bhai Taru Singh Ji", "c": "mela"}, {"d": "2026-07-20", "t": "Parkash Gurpurab Sri Satguru Uday Singh Ji", "c": "gurpurab"}, {"d": "2026-07-24", "t": "Miri Piri Diwas (Sri Guru Hargobind Sahib Ji)", "c": "gurpurab"}, {"d": "2026-07-29", "t": "Guru Purnima", "c": "other"}, {"d": "2026-07-29", "t": "Puranmashi: Full Moon Night", "c": "moon"}, {"d": "2026-07-31", "t": "Martyrdom Day Sardar Udham Singh", "c": "mela"}, {"d": "2026-08-05", "t": "Shaheedi Mela Raikot", "c": "mela"}, {"d": "2026-08-07", "t": "Parkash Gurpurab Sri Guru Harkrishan Ji", "c": "gurpurab"}, {"d": "2026-08-12", "t": "Masya: New Moon Night", "c": "moon"}, {"d": "2026-08-15", "t": "Independence Day India", "c": "other"}, {"d": "2026-08-17", "t": "Sangrand: Bhadon", "c": "sangrand"}, {"d": "2026-08-20", "t": "Gurgaddi Diwas Sri Satguru Jagjit Singh Ji", "c": "gurpurab"}, {"d": "2026-08-21", "t": "Jyoti Jyot Diwas Sri Satguru Partap Singh Ji", "c": "gurpurab"}, {"d": "2026-08-28", "t": "Raksha Bandhan", "c": "other"}, {"d": "2026-08-28", "t": "Puranmashi: Full Moon Night", "c": "moon"}, {"d": "2026-09-04", "t": "Sri Krishna Janmashtami", "c": "other"}, {"d": "2026-09-10", "t": "Dastar Bandi Diwas Sri Satguru Jagjit Singh Ji", "c": "gurpurab"}, {"d": "2026-09-11", "t": "Masya: New Moon Night", "c": "moon"}, {"d": "2026-09-12", "t": "Remembrance Day Sri Mata Bhupinder Kaur Ji", "c": "gurpurab"}, {"d": "2026-09-13", "t": "Gurgaddi Diwas Sri Guru Arjan Dev Ji", "c": "gurpurab"}, {"d": "2026-09-15", "t": "Namdhari Shaheedi Mela Amritsar", "c": "mela"}, {"d": "2026-09-17", "t": "Gurgaddi Diwas Sri Satguru Ram Singh Ji", "c": "gurpurab"}, {"d": "2026-09-17", "t": "Sangrand: Asu", "c": "sangrand"}, {"d": "2026-09-20", "t": "Annual Naam Simran Jap Paryog begins, Sri Bhaini Sahib (20 Sept – 13 Oct)", "c": "mela"}, {"d": "2026-09-24", "t": "Jyoti Jyot Diwas Sri Guru Ram Das Ji", "c": "gurpurab"}, {"d": "2026-09-26", "t": "Jyoti Jyot Diwas Sri Guru Amar Das Ji", "c": "gurpurab"}, {"d": "2026-09-26", "t": "Puranmashi: Full Moon Night", "c": "moon"}, {"d": "2026-09-28", "t": "Janam Shaheed Bhagat Singh", "c": "mela"}, {"d": "2026-10-01", "t": "Gurgaddi Diwas Sri Guru Angad Dev Ji", "c": "gurpurab"}, {"d": "2026-10-05", "t": "Jyoti Jyot Diwas Sri Guru Nanak Dev Ji", "c": "gurpurab"}, {"d": "2026-10-10", "t": "Masya: New Moon Night", "c": "moon"}, {"d": "2026-10-11", "t": "Navratri begins", "c": "other"}, {"d": "2026-10-13", "t": "Bhog Jap Paryog 2026 / Parkash Gurpurab Sri Satguru Hari Singh Ji", "c": "gurpurab"}, {"d": "2026-10-14", "t": "Asu Mela, Sri Bhaini Sahib (14–18 Oct)", "c": "mela"}, {"d": "2026-10-17", "t": "Sangrand: Kattak", "c": "sangrand"}, {"d": "2026-10-20", "t": "Dussehra", "c": "other"}, {"d": "2026-10-25", "t": "UK Summer Time ends", "c": "other"}, {"d": "2026-10-26", "t": "Puranmashi: Full Moon Night", "c": "moon"}, {"d": "2026-10-27", "t": "Parkash Gurpurab Sri Guru Ram Das Ji", "c": "gurpurab"}, {"d": "2026-10-29", "t": "Karwa Chauth", "c": "other"}, {"d": "2026-11-03", "t": "Gurgaddi Diwas Sri Guru Harkrishan Ji", "c": "gurpurab"}, {"d": "2026-11-03", "t": "Jyoti Jyot Diwas Sri Guru Har Rai Ji", "c": "gurpurab"}, {"d": "2026-11-08", "t": "Bandi Chhorh Diwas and Diwali", "c": "mela"}, {"d": "2026-11-09", "t": "Masya: New Moon Night", "c": "moon"}, {"d": "2026-11-10", "t": "Vikram Samvat New Year 2083 & Vishwakarma Day", "c": "other"}, {"d": "2026-11-15", "t": "Shaheedi Diwas Baba Deep Singh Ji", "c": "mela"}, {"d": "2026-11-16", "t": "Sangrand: Maghar", "c": "sangrand"}, {"d": "2026-11-20", "t": "Janam Bhagat Namdev Ji", "c": "other"}, {"d": "2026-11-20", "t": "Parkash Gurpurab Sri Satguru Jagjit Singh Ji", "c": "gurpurab"}, {"d": "2026-11-24", "t": "Parkash Gurpurab Sri Guru Nanak Dev Ji", "c": "gurpurab"}, {"d": "2026-11-24", "t": "Puranmashi: Full Moon Night", "c": "moon"}, {"d": "2026-11-26", "t": "Namdhari Shaheedi Mela Ludhiana", "c": "mela"}, {"d": "2026-11-29", "t": "Namdhari Sikh Sangat UK Gurpurb Mela, East London Gurdwara (see photos)", "c": "uk", "link": "index.html#gurpurb"}, {"d": "2026-12-08", "t": "Masya: New Moon Night", "c": "moon"}, {"d": "2026-12-12", "t": "Gurgaddi Diwas Sri Guru Gobind Singh Ji", "c": "gurpurab"}, {"d": "2026-12-13", "t": "Gurgaddi Diwas Sri Satguru Uday Singh Ji", "c": "gurpurab"}, {"d": "2026-12-13", "t": "International Naam Simran Day", "c": "mela"}, {"d": "2026-12-13", "t": "Jyoti Jyot Diwas Sri Satguru Jagjit Singh Ji", "c": "gurpurab"}, {"d": "2026-12-14", "t": "Martyrdom Day Sri Guru Teg Bahadur Ji", "c": "mela"}, {"d": "2026-12-16", "t": "Sangrand: Poh", "c": "sangrand"}, {"d": "2026-12-22", "t": "Shaheedi Diwas Vade Sahibzade", "c": "mela"}, {"d": "2026-12-23", "t": "Puranmashi: Full Moon Night", "c": "moon"}, {"d": "2026-12-23", "t": "Dastar Bandi Diwas Sri Satguru Uday Singh Ji", "c": "gurpurab"}, {"d": "2026-12-23", "t": "Shaheedi Jor Mela Chamkaur Sahib (21–23 Dec)", "c": "mela"}, {"d": "2026-12-23", "t": "Jyoti Jyot Diwas Sri Satguru Balak Singh Ji", "c": "gurpurab"}, {"d": "2026-12-25", "t": "Christmas Day", "c": "other"}, {"d": "2026-12-27", "t": "Shaheedi Diwas Chhote Sahibzade & Mata Gujri Ji", "c": "mela"}, {"d": "2026-12-28", "t": "Shaheedi Mela Fatehgarh Sahib (26–28 Dec)", "c": "mela"}, {"d": "2027-01-01", "t": "New Year’s Day 2027", "c": "other"}, {"d": "2027-01-04", "t": "Jyoti Jyot Diwas Mata Chand Kaur Ji", "c": "gurpurab"}, {"d": "2027-01-14", "t": "Mela Maghi Muktsar", "c": "mela"}, {"d": "2027-01-15", "t": "Parkash Gurpurab Sri Guru Gobind Singh Ji", "c": "gurpurab"}, {"d": "2027-01-17", "t": "Shaheedi Mela Malerkotla Day 1", "c": "mela"}, {"d": "2027-01-18", "t": "Pardesh Gavan – Sri Satguru Ram Singh Ji", "c": "gurpurab"}, {"d": "2027-01-18", "t": "Shaheedi Mela Malerkotla Day 2", "c": "mela"}, {"d": "2027-01-26", "t": "Republic Day India", "c": "other"}, {"d": "2027-02-05", "t": "Avtar Gurpurab Sri Satguru Ram Singh Ji / Basant Panchmi", "c": "gurpurab"}, {"d": "2027-02-19", "t": "Parkash Gurpurab Sri Guru Har Rai Ji", "c": "gurpurab"}, {"d": "2027-02-20", "t": "Bhagat Ravidass Jayanti", "c": "other"}, {"d": "2027-03-22", "t": "Parkash Gurpurab Sri Satguru Balak Singh Ji", "c": "gurpurab"}, {"d": "2027-03-22", "t": "Hola Mahala, Sri Bhaini Sahib (22–26 March)", "c": "mela"}, {"d": "2027-03-23", "t": "Martyrs’ Day – Shaheed Bhagat Singh Ji", "c": "mela"}, {"d": "2027-03-25", "t": "Parkash Gurpurab Sri Satguru Partap Singh Ji", "c": "gurpurab"}, {"d": "2027-04-04", "t": "Gurgaddi Diwas Sri Guru Har Rai Ji", "c": "gurpurab"}];
+
+const LABELS = {uk:'UK Sangat', gurpurab:'Gurpurab', mela:'Mela / Shaheedi', sangrand:'Sangrand', moon:'Puranmashi / Masya', other:'Other'};
+const monthsEl = document.getElementById('months');
+const emptyEl = document.getElementById('empty');
+const pastBox = document.getElementById('show-past');
+let filter = 'all';
+
+const today = new Date(); today.setHours(0,0,0,0);
+const parse = s => { const [y,m,d] = s.split('-').map(Number); return new Date(y, m-1, d); };
+const fmtMonth = d => d.toLocaleDateString('en-GB', {month:'long', year:'numeric'});
+const fmtLong = d => d.toLocaleDateString('en-GB', {weekday:'long', day:'numeric', month:'long', year:'numeric'});
+const ymd = d => d.getFullYear() + String(d.getMonth()+1).padStart(2,'0') + String(d.getDate()).padStart(2,'0');
+const gcal = e => {
+  const d = parse(e.d), n = new Date(d); n.setDate(n.getDate()+1);
+  return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent(e.t) +
+    '&dates=' + ymd(d) + '/' + ymd(n) + '&details=' + encodeURIComponent('From the Namdhari calendar at namdharisikhs.co.uk');
+};
+const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+function render() {
+  const showPast = pastBox.checked;
+  const list = EVENTS.filter(e => (filter === 'all' || e.c === filter) && (showPast || parse(e.d) >= today));
+  emptyEl.hidden = list.length > 0;
+  let html = '', month = '', day = '';
+  list.forEach(e => {
+    const d = parse(e.d), m = fmtMonth(d);
+    if (m !== month) {
+      if (month) html += '</ol></section>';
+      html += '<section class="month"><h2>' + m + '</h2><ol class="days">';
+      month = m; day = '';
+    }
+    const isToday = +d === +today, past = d < today, newDay = e.d !== day;
+    day = e.d;
+    const title = e.link ? '<a href="' + e.link + '">' + esc(e.t) + '</a>' : esc(e.t);
+    html += '<li class="ev ' + e.c + (past ? ' past' : '') + (isToday ? ' today' : '') + (newDay ? '' : ' same-day') + '">' +
+      '<time datetime="' + e.d + '">' + (newDay ? '<b>' + d.getDate() + '</b><span>' + d.toLocaleDateString('en-GB',{weekday:'short'}) + '</span>' : '') + '</time>' +
+      '<div class="ev-body"><span class="ev-title">' + title + '</span>' +
+      '<span class="tag"><i class="dot ' + e.c + '"></i>' + LABELS[e.c] + (isToday ? ' · Today' : '') + '</span></div>' +
+      (past ? '' : '<a class="ev-add" href="' + gcal(e) + '" target="_blank" rel="noopener" aria-label="Add ' + esc(e.t) + ' to Google Calendar">+ Calendar</a>') +
+      '</li>';
+  });
+  if (month) html += '</ol></section>';
+  monthsEl.innerHTML = html;
+}
+
+// "Next" highlight: the next date that isn't a moon or Sangrand day
+const next = EVENTS.find(e => parse(e.d) >= today && !['moon','sangrand','other'].includes(e.c));
+if (next) {
+  document.getElementById('next').hidden = false;
+  document.getElementById('next-title').textContent = next.t;
+  document.getElementById('next-date').textContent = fmtLong(parse(next.d));
+  document.getElementById('next-cal').href = gcal(next);
+}
+
+document.querySelectorAll('.filters button').forEach(b => b.addEventListener('click', () => {
+  document.querySelectorAll('.filters button').forEach(x => x.setAttribute('aria-pressed', 'false'));
+  b.setAttribute('aria-pressed', 'true');
+  filter = b.dataset.f;
+  render();
+}));
+pastBox.addEventListener('change', render);
+render();
+
+// Mobile menu
+const toggle = document.querySelector('.menu-toggle'), nav = document.getElementById('nav');
+toggle.addEventListener('click', () => {
+  const open = nav.classList.toggle('open');
+  toggle.setAttribute('aria-expanded', open);
+  toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+});
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
