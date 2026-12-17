@@ -54,8 +54,23 @@
   </div>
 </section>
 
-<!-- Remembrance note: Shaheedi Purab of Sri Guru Tegh Bahadur Ji (14 December) -->
-<section class="remember" id="remembrance" aria-labelledby="remember-title">
+<!-- Prakash Purab of Sri Guru Gobind Singh Ji (15 Jan 2027). Shows itself from 1 Jan 2027 and hides from 1 Feb 2027. -->
+<section class="remember remember-pic" id="prakash-purab" aria-labelledby="prakash-title" data-from="2027-01-01" data-until="2027-02-01" hidden>
+  <div class="wrap">
+    <img src="assets/img/guru-gobind-singh-ji.jpg" alt="Painting of Sri Guru Gobind Singh Ji" loading="lazy">
+    <div>
+    <p class="remember-gm" lang="pa">ਸ੍ਰੀ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ</p>
+    <h2 id="prakash-title">Prakash Purab of Sri Guru Gobind Singh&nbsp;Ji</h2>
+    <p class="remember-date">Friday 15 January 2027</p>
+    <p>Born in Patna in 1666, Sri Guru Gobind Singh Ji, the tenth Sikh Guru, was a spiritual master, warrior, poet and philosopher. He succeeded his father, Sri Guru Tegh Bahadur Ji, at a tender age and dedicated his life to fighting tyranny and religious persecution.</p>
+    <p>His most significant contribution was the creation of the Khalsa Panth in 1699, a casteless community of Saint-Soldiers initiated to uphold righteousness and protect the innocent, defining Sikh identity through the Five Ks. His entire family, including his four sons, the Sahibzade, sacrificed their lives for the faith.</p>
+    <p>A pillar of strength, he epitomised Chardi Kala (high spirits), teaching that truth and justice must prevail, even in the face of extreme adversity. His life remains an inspiration, exemplifying an unwavering commitment to divine principles and human dignity, a legacy that continues to guide and empower generations.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Remembrance note: Shaheedi Purab of Sri Guru Tegh Bahadur Ji (14 December). Hides itself from 1 Jan 2027. -->
+<section class="remember" id="remembrance" aria-labelledby="remember-title" data-until="2027-01-01">
   <div class="wrap">
     <p class="remember-gm" lang="pa">ਸ੍ਰੀ ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ</p>
     <h2 id="remember-title">Remembering the Shaheedi of Sri Guru Tegh Bahadur Ji</h2>
@@ -450,6 +465,18 @@ document.getElementById('contact-form').addEventListener('submit', e => {
   note.textContent = 'Your email app should now be open with your message ready to send.';
 });
 
+
+// Show or hide dated notes (data-from / data-until, YYYY-MM-DD, UK date)
+(() => {
+  const today = new Date(); today.setHours(0, 0, 0, 0);
+  const day = v => { const [y, m, d] = v.split('-').map(Number); return new Date(y, m - 1, d); };
+  document.querySelectorAll('[data-from], [data-until]').forEach(el => {
+    const from = el.dataset.from ? day(el.dataset.from) : null;
+    const until = el.dataset.until ? day(el.dataset.until) : null;
+    if ((from && today < from) || (until && today >= until)) el.remove();
+    else el.hidden = false;
+  });
+})();
 
 // Photo viewer for the Gurpurb Mela gallery
 (() => {

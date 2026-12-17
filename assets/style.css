@@ -358,3 +358,9 @@ body > footer .copy a:hover{color:var(--gold-light)}
 .remember h2{font-size:clamp(1.6rem,3vw,2.2rem);margin-bottom:.7em}
 .remember p{margin-left:auto;margin-right:auto;color:var(--ink-soft);font-size:1.1rem}
 .remember p:last-child{margin-bottom:0}
+.remember-date{font-family:var(--sans);font-weight:500;color:var(--saffron)!important;margin-top:-.4em!important}
+.remember + .remember{border-top:1px solid var(--line)}
+.remember-pic .wrap{max-width:1080px;display:grid;grid-template-columns:300px 1fr;gap:48px;align-items:center;text-align:left}
+.remember-pic img{width:100%;border-radius:150px 150px 6px 6px;border:4px solid var(--gold)}
+.remember-pic p{margin-left:0;margin-right:0}
+@media (max-width:760px){.remember-pic .wrap{grid-template-columns:1fr;gap:28px;text-align:center}.remember-pic img{max-width:240px;margin:0 auto}.remember-pic p{margin-left:auto;margin-right:auto}}
